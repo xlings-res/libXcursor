@@ -12,6 +12,7 @@ and fails elsewhere, which is
 |---|---|
 | version | `1.2.3` |
 | upstream | https://xorg.freedesktop.org/archive/individual/lib/libXcursor-1.2.3.tar.xz |
+| licence | MIT |
 | sha256 | `b85ad01f2ba44265921fd0f5133254b5bd4068e7dfc29368c8b96ad93b332bba` |
 | recipe | [`xim-pkgindex/pkgs/l/libXcursor.lua`](https://github.com/openxlings/xim-pkgindex/blob/main/pkgs/l/libXcursor.lua) |
 
